@@ -1,8 +1,8 @@
 {
-  "latest": "0.1.160",
+  "latest": "0.1.161",
   "minSupported": "0.1.0",
-  "downloadUrl": "https://github.com/Ruslando123/ustaz-pro-suite-releases/releases/download/v0.1.160/UstazProLego-setup.exe",
-  "notes": "Переворачиваемые карточки: ответ на обороте целиком, без обрезки; текст на лицевой стороне без картинки — крупно по центру. Опубликуйте обновление ранее выложенных уроков из LEGO, чтобы в них попал новый плеер.",
-  "sha256": "1ECDF84B87471A9D0E4737DCBE9E6C6BE4091E639F1A73966BD9E2A67F8959BD",
-  "sizeBytes": 514984448
+  "downloadUrl": "https://github.com/Ruslando123/ustaz-pro-suite-releases/releases/download/v0.1.161/UstazProLego-setup.exe",
+  "notes": "Видео засчитывается досмотренным на ускоренной скорости и после обновления страницы; урок открывается быстрее; MOV и MKV сжимаются без ошибки. Опубликуйте обновление ранее выложенных уроков из LEGO, чтобы в них попал новый плеер.",
+  "sha256": "119848D64C5C00B9DD3946741125D4240945C4BB5352FE19F3D86A777E0A37D8",
+  "sizeBytes": 514992640
 }
